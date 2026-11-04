@@ -33,12 +33,11 @@
     prettiercheck = "!git diff --diff-filter=MA --name-only HEAD~2... | xargs npx prettier --check"
     prettierwrite = "!git diff --diff-filter=MA --name-only HEAD~2... | xargs npx prettier --write"
     giveup        = "!f() { \
-        branch=$(git rev-parse --abbrev-ref HEAD); \
-        git checkout main && \
-        git pull && \
-        git branch -d \"$branch\" && \
-        git push origin --delete \"$branch\"; \
-    }; f"
+            branch=$(git rev-parse --abbrev-ref HEAD); \
+            main=$(git symbolic-ref --short refs/remotes/origin/HEAD 2>/dev/null || { git remote set-head origin --auto >/dev/null && git symbolic-ref --short refs/remotes/origin/HEAD; }); \
+            main=${main#origin/}; \
+            git checkout "$main" && git pull && git branch -d "$branch" && git push origin --delete "$branch"; \
+          }; f"
 
 [push]
     default = simple
