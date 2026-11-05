@@ -12,3 +12,6 @@ inject_token = true
 
 [allow]
 read = ["/home/hmpry/.npmrc"]
+
+[git_guard]
+protect_default_branch_only = false
