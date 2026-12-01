@@ -7,4 +7,4 @@ Do `sh -c "$(curl -fsLS get.chezmoi.io)" -- init --apply https://github.com/Pete
 
 Use the email applicable for your machine when prompted. This email will be used as your Git default.
 
-masse
+masse greier
