@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="4d01d83e-489e-4797-ae63-5ff75cfd50cf" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "PeterRydberg"
+  }
+}]]></component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="layer-1" />
+                    <option name="lastUsedInstant" value="1796117265" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="layer-3" />
+                    <option name="lastUsedInstant" value="1796116870" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="layer-2" />
+                    <option name="lastUsedInstant" value="1796116824" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:PeterRydberg/dotfiles.git",
+    "accountId": "bd0099db-8c97-42d6-82e2-cc7ca04d4c44"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2332582478842018" />
+      <entry key="MS500" value="1.7474246243174694" />
+      <entry key="S2" value="1.9298071161861914" />
+      <entry key="S5" value="1.976738795918269" />
+      <entry key="S10" value="2.0598970829687655" />
+      <entry key="S30" value="2.5011843431441063" />
+      <entry key="S60" value="2.9396427684064754" />
+      <entry key="M2" value="3.3462010608018447" />
+      <entry key="M5" value="3.6995270664378346" />
+      <entry key="M10" value="3.872423412794091" />
+      <entry key="M15" value="4.11482924949282" />
+      <entry key="M30" value="5.848837913672414" />
+      <entry key="H1" value="9.8858379146164" />
+      <entry key="H2" value="14.545334407402354" />
+      <entry key="H4" value="18.144387453938673" />
+      <entry key="D1" value="22.086175095393447" />
+      <entry key="W1" value="22.86663148971055" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0721675671044546" />
+      <entry key="MS500" value="1.6923330855355556" />
+      <entry key="S2" value="1.91397090475196" />
+      <entry key="S5" value="1.9702026257162073" />
+      <entry key="S10" value="2.056515150949507" />
+      <entry key="S30" value="2.4998702496144296" />
+      <entry key="S60" value="2.9388871651995365" />
+      <entry key="M2" value="3.3457760553155698" />
+      <entry key="M5" value="3.6993403780751763" />
+      <entry key="M10" value="3.8723255816065167" />
+      <entry key="M15" value="4.114757800269828" />
+      <entry key="M30" value="5.848774596249956" />
+      <entry key="H1" value="9.88577158899161" />
+      <entry key="H2" value="14.545280634972322" />
+      <entry key="H4" value="18.144352503254918" />
+      <entry key="D1" value="22.086167787057683" />
+      <entry key="W1" value="22.86663040355374" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Mrlp0mzCATcBV5skx9z8FUqecV" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "layer-1",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/hmpry/git/random/dotfiles",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4d01d83e-489e-4797-ae63-5ff75cfd50cf" name="Changes" comment="" />
+      <created>1796116746143</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796116746143</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
