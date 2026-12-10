@@ -11,8 +11,7 @@ keybind = alt+shift+down=resize_split:down,25
 keybind = performable:ctrl+c=copy_to_clipboard
 keybind = performable:ctrl+v=paste_from_clipboard
 
-background-opacity = 0.9
-background-opacity-cells = true
+background-opacity = 0.85
 background-blur = true
 
 keybind = page_up=unbind
