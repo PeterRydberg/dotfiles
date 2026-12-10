@@ -7,58 +7,60 @@ if command -v ghostty >/dev/null 2>&1; then
   exit 0
 fi
 
-FALLBACK=0
-
 ensure_snap() {
   if command -v snap >/dev/null 2>&1; then
     return 0
   fi
   echo "Snap not found. Attempting to install snapd..."
-  if command -v apt >/dev/null 2>&1; then
-    sudo apt update && sudo apt install -y snapd || return 1
+  if command -v apt-get >/dev/null 2>&1; then
+    sudo apt-get update || true
+    sudo apt-get install -y snapd || return 1
     sudo systemctl enable --now snapd.socket || true
   elif command -v dnf >/dev/null 2>&1; then
     sudo dnf install -y snapd || return 1
     sudo systemctl enable --now snapd.socket || true
     # Fedora requires a symlink for classic snaps
-    sudo ln -sf /var/lib/snapd/snap /snap 2>/dev/null || true
+    sudo ln -sfn /var/lib/snapd/snap /snap || true
   else
     return 1
   fi
+  # Wait until a freshly installed snapd is ready
+  sudo snap wait system seed.loaded || true
 }
 
-if [ "$(uname)" = "Darwin" ]; then
-  if command -v brew >/dev/null 2>&1; then
-    brew install --cask ghostty || FALLBACK=1
-  else
-    FALLBACK=1
-  fi
-elif [ "$(uname)" = "Linux" ]; then
-  if command -v pacman >/dev/null 2>&1; then
-    sudo pacman -Sy --noconfirm ghostty || FALLBACK=1
-  elif command -v apk >/dev/null 2>&1; then
-    sudo apk add ghostty || FALLBACK=1
-  elif command -v eopkg >/dev/null 2>&1; then
-    sudo eopkg install ghostty || FALLBACK=1
-  elif command -v apt >/dev/null 2>&1 || command -v dnf >/dev/null 2>&1; then
-    # Neither apt nor dnf have Ghostty in their default repos — use Snap
-    if ensure_snap; then
-      sudo snap install ghostty --classic || FALLBACK=1
-    else
-      FALLBACK=1
-    fi
-  elif command -v snap >/dev/null 2>&1; then
-    sudo snap install ghostty --classic || FALLBACK=1
-  else
-    FALLBACK=1
-  fi
-else
-  FALLBACK=1
-fi
+install_snap() {
+  ensure_snap && sudo snap install ghostty --classic
+}
 
-if [ "${FALLBACK}" = "1" ]; then
+install_ghostty() {
+  case "$(uname)" in
+    Darwin)
+      command -v brew >/dev/null 2>&1 && brew install --cask ghostty
+      ;;
+    Linux)
+      if command -v pacman >/dev/null 2>&1; then
+        sudo pacman -S --needed --noconfirm ghostty
+      elif command -v apk >/dev/null 2>&1; then
+        sudo apk add ghostty
+      elif command -v eopkg >/dev/null 2>&1; then
+        sudo eopkg install ghostty
+      elif command -v apt-get >/dev/null 2>&1; then
+        # Snap first (newer version), apt as fallback (Ubuntu 26.04+)
+        install_snap || { sudo apt-get update && sudo apt-get install -y ghostty; }
+      else
+        # dnf and everything else: Snap
+        install_snap
+      fi
+      ;;
+    *)
+      return 1
+      ;;
+  esac
+}
+
+if install_ghostty; then
+  echo "Ghostty installation complete."
+else
   echo "Warning: Could not install Ghostty automatically."
   echo "Please install it manually: https://ghostty.org/docs/install/binary"
 fi
-
-echo "Ghostty installation complete."
